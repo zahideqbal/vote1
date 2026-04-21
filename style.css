@@ -1,0 +1,39 @@
+
+
+legend{
+  border-color: lightcoral solid ;
+}
+
+.input{
+  border: green solid ;
+  width: 1450px;
+  height: 70px;
+  background-color: yellowgreen;
+  border-radius: 10px 10px 10px;
+  box-shadow: red 10px 1px 30px;
+ 
+}
+
+.button{
+ border: green solid ;
+ height: 90px;
+ width: 1450px;
+ background-color: antiquewhite;
+ border-radius: 10px 10px 10px;
+}
+
+button:hover{
+  color: yellow;
+ background-color: aqua;
+ cursor: pointer;
+ box-shadow: aqua;
+ width: 60px;
+ height: 30px;
+}
+
+
+.legent{
+  border-color: lightcoral solid ;
+  width: 500px;
+  height: 500px;
+}
